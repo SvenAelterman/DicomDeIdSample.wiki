@@ -33,3 +33,12 @@ The original DICOM files will not be modified. Instead, the de-identified DICOM 
 For example, if you provide `C:\DICOM\TestFiles` as the source path, the output will be in a folder `C:\DICOM\TestFiles-Output`. The directory structure of the source path will be recreated in the output path.
 
 In addition, a uidmap.csv file will be created in the source directory. This file contains the DICOM UID tag values that were de-identified as well as the de-identified values. This file can be used to re-identify the original DICOM files.
+
+## Example
+
+`.\DicomDeId.exe "C:\DICOM\ID files\idmap.csv" C:\DICOM\TestFiles`
+
+Notes:
+
+* Arguments must be enclosed between double quotes (`"`) if there is a space or other special character.
+* The ID map CSV file may but is not required to be in the source path.
