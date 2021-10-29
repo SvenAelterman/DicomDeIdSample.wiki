@@ -4,7 +4,9 @@ The local client is a .NET Core 3.1 executable that can be run on a local c
 
 ## Prerequisites
 
-Get the .NET Core 3.1 SDK from Microsoft:
+Get the .NET Core 3.1 runtime from Microsoft: https://dotnet.microsoft.com/download/dotnet/3.1
+
+You only need the base .NET Core 3.1 runtime; no need for the ASP.NET Core or Desktop runtime.
 
 ## Usage
 
