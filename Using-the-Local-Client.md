@@ -1,6 +1,6 @@
 ## Concept
 
-The local client is a .NET Core 3.1 executable that can be run on a local c
+The local client is a .NET Core 3.1 executable that can be run on a local computer to perform the same de-identification that would be performed by the Azure Function.
 
 ## Prerequisites
 
@@ -31,3 +31,5 @@ The path to a folder containing the DICOM files. Only DICOM files with the .dcm 
 The original DICOM files will not be modified. Instead, the de-identified DICOM files will be placed in an output directory adjacent to the input directory and with the suffix `-Output`.
 
 For example, if you provide `C:\DICOM\TestFiles` as the source path, the output will be in a folder `C:\DICOM\TestFiles-Output`. The directory structure of the source path will be recreated in the output path.
+
+In addition, a uidmap.csv file will be created in the source directory. This file contains the DICOM UID tag values that were de-identified as well as the de-identified values. This file can be used to re-identify the original DICOM files.
