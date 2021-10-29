@@ -1,0 +1,31 @@
+## Concept
+
+The local client is a .NET Core 3.1 executable that can be run on a local c
+
+## Prerequisites
+
+Get the .NET Core 3.1 SDK from Microsoft:
+
+## Usage
+
+`.\DicomDeId.exe <path_to_idmap> <path_to_source_files>`
+
+### ID Map CSV File
+
+Provide a path (absolute or relative from the working directory) to a CSV file. The CSV file should contain two columns (with or without a column header):
+
+1. The subject's study ID
+
+    This is the value that will be put in DICOM tag (0010,0020) after de-identification.
+
+2. The subject's current patient ID as found in DICOM tag (0010,0020).
+
+### Source File Path
+
+The path to a folder containing the DICOM files. Only DICOM files with the .dcm extension will be processed.
+
+## Output
+
+The original DICOM files will not be modified. Instead, the de-identified DICOM files will be placed in an output directory adjacent to the input directory and with the suffix `-Output`.
+
+For example, if you provide `C:\DICOM\TestFiles` as the source path, the output will be in a folder `C:\DICOM\TestFiles-Output`. The directory structure of the source path will be recreated in the output path.
