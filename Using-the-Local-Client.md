@@ -10,7 +10,7 @@ You only need the base .NET Core 3.1 runtime; no need for the ASP.NET Core or De
 
 ## Usage
 
-`.\DicomDeId.exe <path_to_idmap> <path_to_source_files>`
+`.\DicomDeId.exe "<path_to_idmap>\idmap.csv" "<path_to_source_files>"`
 
 ### ID Map CSV File
 
