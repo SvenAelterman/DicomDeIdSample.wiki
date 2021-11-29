@@ -43,6 +43,6 @@ Notes:
 * Arguments must be enclosed between double quotes (`"`) if there is a space or other special character.
 * The ID map CSV file may but is not required to be in the source path.
 
-## Filenames
+## PHI in Filenames
 
 This tool will not modify file names. If the file or folder names contain identifying information, consider renaming them before or after running this tool.
